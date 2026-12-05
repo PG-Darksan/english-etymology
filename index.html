@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>英語の語源アトラス（English Etymology Atlas）— 語根・接辞分解ラボ＆歴史・二重語・物語辞典</title>
+  <meta
+    name="description"
+    content="印欧祖語（PIE）・古英語・ノルマン征服・ラテン語・ギリシャ語から現代英語まで。接頭辞・語根・接尾辞のインタラクティブ分解＆合成ラボ、67語根の放射状ファミリー樹形図、三重語・二重語、神話＆日常語ストーリー、民間語源の見破り、実戦クイズで英単語の成り立ちを体系的に学べる語源学習サイト。"
+  />
+  <link rel="canonical" href="https://pg-darksan.github.io/english-etymology/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="英語の語源アトラス（English Etymology Atlas）" />
+  <meta
+    property="og:description"
+    content="英単語を「意味の化石」として解剖するインタラクティブ語源図鑑。語根・接頭辞・接尾辞ラボ、放射状ツリー、歴史年表、二重語、語源クイズを網羅。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/english-etymology/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/english-etymology/assets/hero-etymology-tree.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "英語の語源アトラス（English Etymology Atlas）",
+      "url": "https://pg-darksan.github.io/english-etymology/",
+      "inLanguage": "ja",
+      "description": "英語の語源・歴史的地層・接頭辞・語根・接尾辞・二重語・物語・クイズを体系的に学べるインタラクティブ語源図鑑。"
+    }
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       STICKY HEADER & LIVE VISITOR BADGE
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="英語の語源アトラス トップへ">
+        <span class="brand-mark" aria-hidden="true">Æ</span>
+        <span class="brand-text">
+          <span class="brand-title">英語の語源アトラス</span>
+          <span class="brand-sub">English Etymology Atlas</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="site-nav" aria-label="主要セクション">
+        <a href="#history">語源の歴史</a>
+        <a href="#lab">分解・合成ラボ</a>
+        <a href="#lexicon">語根・接辞辞典</a>
+        <a href="#doublets">三重語・同源語</a>
+        <a href="#stories">物語と暦</a>
+        <a href="#quiz">語源クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-vc" href="#visitor-counter" title="来客数カウンターの詳細を見る">
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-vc-label">来客数</span>
+          <span class="header-vc-num" id="header-visitor-count">---</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="メニューを開く"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         EDITORIAL HERO SECTION
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">HISTORICAL LEXICON &amp; MORPHEME ARCHIVE</p>
+          <h1 class="hero-title">英単語は、2,500年の歴史が織りなす<em>「意味の化石」</em>だ。</h1>
+          <p class="hero-lead">
+            現代英語は、古英語（ゲルマン語）を幹に、ノルマン征服のフランス語、学術のラテン語・ギリシャ語、さらに世界中の借用語が幾重にも重なって生まれました。核となる「語根」と「接頭辞・接尾辞」の法則を掴めば、丸暗記に頼らず数千の英単語が鎖のようにつながります。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#lab">分解・合成ラボで遊ぶ →</a>
+            <a class="btn btn-secondary" href="#lexicon">語根・接辞辞典を引く</a>
+          </div>
+
+          <!-- Instant Global Search -->
+          <div class="global-search-wrap">
+            <div class="global-search-box">
+              <span class="global-search-icon" aria-hidden="true">⌕</span>
+              <label class="sr-only" for="global-search-input">英単語・語根・接辞・日本語で横断検索</label>
+              <input
+                type="search"
+                id="global-search-input"
+                class="global-search-input"
+                placeholder="横断検索：spect, port, salary, 見る..."
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="global-search-clear"
+                class="global-search-clear"
+                aria-label="検索語をクリア"
+                hidden
+              >
+                ×
+              </button>
+            </div>
+            <div id="global-search-results" class="global-search-results" role="region" aria-label="検索結果" hidden></div>
+          </div>
+
+          <div class="hero-stats" aria-label="収録データ概要">
+            <div class="hero-stat">
+              <span class="hero-stat-num" id="stat-roots-count">67</span>
+              <span class="hero-stat-label">厳選コア語根（樹形図付）</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" id="stat-affixes-count">44</span>
+              <span class="hero-stat-label">必須接頭辞・接尾辞</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" id="stat-lab-count">120+</span>
+              <span class="hero-stat-label">分解＆合成パターン</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" id="stat-stories-count">36</span>
+              <span class="hero-stat-label">語源物語・同源語</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-plate">
+          <img
+            class="hero-plate-img"
+            src="./assets/hero-etymology-tree.jpg"
+            width="1200"
+            height="896"
+            alt="印欧祖語の根からラテン語・ギリシャ語・フランス語・ゲルマン語の4大系統へ枝分かれする英語語源の樹の銅版画風イラスト"
+            fetchpriority="high"
+          />
+          <figcaption class="hero-plate-caption">
+            <span>Plate I. 印欧祖語から枝分かれする英語の4大語彙系統</span>
+            <span class="plate-legend">
+              <span class="plate-legend-item"><span class="legend-swatch" style="background:var(--origin-latin);"></span>ラテン語</span>
+              <span class="plate-legend-item"><span class="legend-swatch" style="background:var(--origin-greek);"></span>ギリシャ語</span>
+              <span class="plate-legend-item"><span class="legend-swatch" style="background:var(--origin-french);"></span>フランス語</span>
+              <span class="plate-legend-item"><span class="legend-swatch" style="background:var(--origin-germanic);"></span>ゲルマン語</span>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 1: 英語の4つの地層と歴史年表・グリムの法則
+         ==================================================================== -->
+    <section class="section" id="history">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">01 · STRATA &amp; HISTORICAL EVOLUTION</p>
+            <h2 class="section-title">英語の語彙をつくる「5つの地層」と2,500年の歴史</h2>
+            <p class="section-desc">
+              英語はなぜ綴りと発音がズレているのか？なぜ同じ意味に3つの単語があるのか？その答えはすべて歴史の地層にあります。下の棒グラフや時代タブをクリックして、英語が姿を変えた決定的な瞬間を辿ってみましょう。
+            </p>
+          </div>
+        </div>
+
+        <!-- Interactive Vocabulary Strata Bar -->
+        <div class="strata-card">
+          <div class="strata-header">
+            <h3 class="strata-title">現代英語の語源別構成比（クリックして各地層を詳しく見る）</h3>
+            <span class="strata-source">出典目安：Finkenstaedt &amp; Wolff, <em>Ordered Profusion</em> (1973) 辞書見出し語約8万語調査</span>
+          </div>
+
+          <div class="strata-bar" id="strata-bar" role="group" aria-label="語源別構成比バー"></div>
+
+          <div class="strata-detail-grid">
+            <div class="strata-panel" id="strata-panel" aria-live="polite"></div>
+            <div class="strata-insight">
+              <strong>知っておきたい言語学の逆説：「辞書」と「日常会話」の比率は逆転する</strong>
+              辞書の総見出し語ではフランス語系＋ラテン語系が約58%と過半数を占めますが、日常会話や文章で最も頻繁に使われる<strong>基本100語の実に9割以上はゲルマン（古英語）系</strong>です。つまり英語は「古英語の骨格と日常語」に、「仏・羅・希の高度な知的語彙」を接ぎ木したハイブリッド言語なのです。
+            </div>
+          </div>
+        </div>
+
+        <!-- 6-Era Interactive Historical Timeline -->
+        <div class="timeline-tabs" id="timeline-tabs" role="tablist" aria-label="英語史の6時代"></div>
+        <div class="timeline-stage" id="timeline-stage" aria-live="polite"></div>
+
+        <!-- Grimm's Law Comparative Box -->
+        <div class="grimm-card">
+          <h3 class="sub-block-title">同じ祖先なのに音が違う秘密 — グリムの法則（Grimm's Law）</h3>
+          <p class="sub-block-desc" style="margin-bottom:0;">
+            童話収集で有名なヤコブ・グリムが体系化した大発見。ゲルマン語派（英語の祖先）では古代に特定の子音が規則的に推移したため、<strong>foot（英語）と pedal（ラテン系）</strong>、<strong>heart（英語）と cordial（ラテン系）</strong>のように、見た目が変わっても実は同じ印欧祖語に由来する単語が大量に存在します。
+          </p>
+          <div class="grimm-grid" id="grimm-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: INTERACTIVE MORPHEME LAB (DISSECTOR & SYNTHESIZER)
+         ==================================================================== -->
+    <section class="section section-band" id="lab">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">02 · INTERACTIVE MORPHEME LAB</p>
+            <h2 class="section-title">語源分解＆ブロック合成ラボ</h2>
+            <p class="section-desc">
+              英単語を「接頭辞（方向）＋ 語根（核の意味）＋ 接尾辞（品詞）」のレゴブロックのように解剖・合成して体感できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-shell">
+          <div class="lab-mode-bar">
+            <div class="lab-mode-tabs" role="tablist" aria-label="ラボのモード切り替え">
+              <button
+                type="button"
+                class="lab-mode-btn is-active"
+                id="lab-tab-dissector"
+                data-lab-mode="dissector"
+                role="tab"
+                aria-selected="true"
+              >
+                Mode A：単語解剖シミュレーター（36語）
+              </button>
+              <button
+                type="button"
+                class="lab-mode-btn"
+                id="lab-tab-synthesizer"
+                data-lab-mode="synthesizer"
+                role="tab"
+                aria-selected="false"
+              >
+                Mode B：語源ブロック合成ビルダー（12語根 × 接頭辞）
+              </button>
+            </div>
+            <div class="lab-legend" aria-hidden="true">
+              <span><span class="legend-swatch" style="background:var(--morph-prefix);"></span>接頭辞</span>
+              <span><span class="legend-swatch" style="background:var(--morph-root);"></span>語根</span>
+              <span><span class="legend-swatch" style="background:var(--morph-suffix);"></span>接尾辞</span>
+            </div>
+          </div>
+
+          <div class="lab-body">
+            <!-- Mode A: Word Dissector -->
+            <div id="lab-panel-dissector" role="tabpanel" aria-labelledby="lab-tab-dissector">
+              <div class="dissector-controls">
+                <div class="filter-pills" id="dissector-level-pills"></div>
+                <div>
+                  <label class="sr-only" for="dissector-search">解剖する単語を絞り込む</label>
+                  <input
+                    type="search"
+                    id="dissector-search"
+                    class="dissector-search"
+                    placeholder="単語・意味・パーツで絞込..."
+                  />
+                </div>
+              </div>
+
+              <div class="dissector-word-chips" id="dissector-chips" aria-label="解剖対象の英単語一覧"></div>
+              <div class="blueprint-stage" id="blueprint-stage" aria-live="polite"></div>
+            </div>
+
+            <!-- Mode B: Morpheme Synthesizer -->
+            <div id="lab-panel-synth" role="tabpanel" aria-labelledby="lab-tab-synthesizer" hidden>
+              <div class="synth-layout">
+                <div>
+                  <div class="synth-step">
+                    <h3 class="synth-step-label"><span class="synth-step-num">1</span> 核となる「語根（Root）」を選ぶ</h3>
+                    <div class="synth-root-grid" id="synth-root-grid"></div>
+                  </div>
+                  <div class="synth-step" style="margin-bottom:0;">
+                    <h3 class="synth-step-label"><span class="synth-step-num">2</span> 方向や意味を加える「接頭辞（Prefix）」を組み合わせる</h3>
+                    <div class="synth-prefix-grid" id="synth-prefix-grid"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="synth-result-card" id="synth-result-card" aria-live="polite"></div>
+                  <div class="synth-tree-wrap">
+                    <p class="synth-tree-title">語根から広がる派生語ツリー（ノードをクリックして切替）</p>
+                    <div id="synth-tree-container"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 1: HisatorNotebook (PR · 広告)
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner">
+          <div class="sponsor-logo-wrap">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="68"
+              height="68"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">英単語の語源ツリー・洋書PDF・TOEIC/英検対策・英語動画学習を、1つのワークスペースに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接ペン書き込み・Office / Markdown 編集・広告なしの集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携・317資格試験対策パネルを1つに統合したオールインワン学習＆仕事アプリ。語根ごとの単語ネットワーク構築や、長文PDFの精読、英検・TOEIC・IELTS対策の体系整理に最適です。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体図ミニマップ</li>
+              <li>PDF ペン書込 / Office / Markdown</li>
+              <li>広告なし集中動画プレイヤー</li>
+              <li>3大AI ＆ 317資格試験対策パネル</li>
+              <li>2分割・4画面分割ワークスペース</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         SECTION 3: MORPHEME ENCYCLOPEDIA (ROOTS / PREFIXES / SUFFIXES)
+         ==================================================================== -->
+    <section class="section" id="lexicon">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">03 · CORE MORPHEME ENCYCLOPEDIA</p>
+            <h2 class="section-title">最重要 語根・接頭辞・接尾辞マスター辞典</h2>
+            <p class="section-desc">
+              英語学習で圧倒的な費用対効果を発揮する語根・接頭辞・接尾辞を網羅。各語根カードをクリックすると、中心から派生語が広がる「放射状語源ツリー」と詳細分解が開きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="lexicon-toolbar">
+          <div class="lexicon-tabs" id="lexicon-tabs" role="tablist" aria-label="辞典カテゴリー">
+            <button type="button" class="lexicon-tab is-active" data-lex-tab="roots" role="tab" aria-selected="true">
+              語根 Roots <span id="tab-count-roots"></span>
+            </button>
+            <button type="button" class="lexicon-tab" data-lex-tab="prefixes" role="tab" aria-selected="false">
+              接頭辞 Prefixes <span id="tab-count-prefixes"></span>
+            </button>
+            <button type="button" class="lexicon-tab" data-lex-tab="suffixes" role="tab" aria-selected="false">
+              接尾辞 Suffixes <span id="tab-count-suffixes"></span>
+            </button>
+          </div>
+
+          <div class="lexicon-filters">
+            <div class="filter-pills" id="lexicon-filter-pills"></div>
+            <label class="sr-only" for="lexicon-search">辞典内を検索</label>
+            <input
+              type="search"
+              id="lexicon-search"
+              class="lexicon-search"
+              placeholder="語根・単語・意味で検索..."
+            />
+          </div>
+        </div>
+
+        <p class="lexicon-count" id="lexicon-count"></p>
+        <div id="lexicon-grid"></div>
+
+        <!-- Prefix Assimilation Cheat Sheet -->
+        <div class="assimilation-box">
+          <h3 class="sub-block-title">語源解読の最大のカギ — 接頭辞の「子音同化」早見表</h3>
+          <p class="sub-block-desc" style="margin-bottom:0;">
+            <code>attract</code> の <code>at-</code>、<code>support</code> の <code>sup-</code>、<code>illegal</code> の <code>il-</code> がなぜ二重子音になるのか？それは接頭辞の末尾が「発音しやすいように後ろの語根の頭文字へ姿を変える（同化）」からです。この6行を知るだけで未知語が一気に見抜けます。
+          </p>
+          <div class="table-scroll">
+            <table class="archival-table">
+              <thead>
+                <tr>
+                  <th>元の接頭辞</th>
+                  <th>後続する頭文字</th>
+                  <th>変化後の姿</th>
+                  <th>代表例</th>
+                  <th>音韻上の理由</th>
+                </tr>
+              </thead>
+              <tbody id="assimilation-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: TRIPLETS, FARM VS TABLE & SURPRISING DOUBLETS
+         ==================================================================== -->
+    <section class="section section-band" id="doublets">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">04 · TRIPLETS, DOUBLETS &amp; COGNATES</p>
+            <h2 class="section-title">英語の多層構造 — 三重語・牧場と食卓・意外な同源語</h2>
+            <p class="section-desc">
+              複数の言語層が重なり合った結果、英語は「ほぼ同じ意味なのに格式（レジスター）が違う類義語群」や「見た目も意味も違うのに実は同じ1語から分かれた兄弟語（二重語＝Doublets）」の宝庫になりました。
+            </p>
+          </div>
+        </div>
+
+        <!-- Three-Tier Register Matrix -->
+        <div class="triplet-panel">
+          <h3 class="sub-block-title">1. 古英語・フランス語・ラテン語の「三層レジスター」対照表</h3>
+          <p class="sub-block-desc">
+            左から右へ進むにつれ、日常的・親密な響き（古英語）→ 洗練された文語（フランス語）→ 格式高い学術・法曹表現（ラテン語）へとニュアンスが変化します。
+          </p>
+          <div class="table-scroll">
+            <table class="archival-table">
+              <thead>
+                <tr>
+                  <th>コアの意味</th>
+                  <th><span class="origin-tag origin-germanic">古英語系（日常・率直）</span></th>
+                  <th><span class="origin-tag origin-french">フランス語系（洗練・社交）</span></th>
+                  <th><span class="origin-tag origin-latin">ラテン語系（学術・公式）</span></th>
+                </tr>
+              </thead>
+              <tbody id="triplets-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 1066 Farm vs Table -->
+        <h3 class="sub-block-title">2. 1066年ノルマン征服が生んだ「牧場（古英語）」vs「食卓（フランス語）」</h3>
+        <p class="sub-block-desc">
+          農場で家畜の世話をしたのは古英語を話すイングランドの農民、城の食卓で肉料理を味わったのはフランス語を話すノルマン貴族でした。
+        </p>
+        <div class="farm-grid" id="farm-grid"></div>
+
+        <!-- Surprising Doublets -->
+        <h3 class="sub-block-title">3. 実は同じ祖先だった！驚きの同源語（Doublets）12選</h3>
+        <p class="sub-block-desc">
+          時代や経由地（ラテン語直輸入かフランス語経由か、古英語か古ノルド語か）の違いだけで、まったく別人のように分かれた兄弟語たち。
+        </p>
+        <div class="doublets-grid" id="doublets-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: STORIES, CALENDAR ORIGINS & FOLK ETYMOLOGY MYTHBUSTERS
+         ==================================================================== -->
+    <section class="section" id="stories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">05 · ETYMOLOGY STORIES, CALENDAR &amp; MYTHBUSTERS</p>
+            <h2 class="section-title">物語で覚える語源ギャラリー・暦の起源・民間語源の罠</h2>
+            <p class="section-desc">
+              神話の神々、古代ローマの選挙風景、ペスト検疫の港町、さらには日本語「大君」まで。背景にある人間のドラマを知れば、英単語は二度と忘れません。
+            </p>
+          </div>
+          <div class="filter-pills" id="stories-filter-pills"></div>
+        </div>
+
+        <div class="stories-grid" id="stories-grid"></div>
+
+        <!-- Days & Months Calendar Etymology -->
+        <div class="calendar-panel">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+            <div>
+              <h3 class="sub-block-title" style="margin-bottom:4px;">曜日と月の語源カレンダー — なぜ October（8）は10月なのか？</h3>
+              <p class="sub-block-desc" style="margin-bottom:0;">
+                曜日には北欧神話とローマの神々が、月の名前には古代ローマ暦（3月始まり）の痕跡がそのまま閉じ込められています。
+              </p>
+            </div>
+            <div class="filter-pills" id="calendar-tabs">
+              <button type="button" class="filter-pill is-active" data-cal="days">曜日（7日）</button>
+              <button type="button" class="filter-pill" data-cal="months">月（12か月）</button>
+            </div>
+          </div>
+          <div id="calendar-container"></div>
+        </div>
+
+        <!-- Folk Etymology Mythbusters -->
+        <div class="myth-panel">
+          <h3 class="sub-block-title">要注意！広まりすぎた「民間語源（ウソ語源・バクロニム）」の罠 6選</h3>
+          <p class="sub-block-desc" style="margin-bottom:0;">
+            雑学としてよく語られる「頭文字説（バクロニム）」の多くは後世の創作です。歴史的史料（OED等）に照らした正確な語源と見比べてみましょう。
+          </p>
+          <div class="myth-grid" id="myth-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: INTERACTIVE ETYMOLOGY QUIZ
+         ==================================================================== -->
+    <section class="section section-band" id="quiz">
+      <div class="container">
+        <div class="section-head" style="justify-content:center;text-align:center;">
+          <div>
+            <p class="section-kicker">06 · ETYMOLOGY MASTERY QUIZ</p>
+            <h2 class="section-title">実戦！英語の語源マスタークイズ（全20問）</h2>
+            <p class="section-desc" style="margin:0 auto;">
+              語根の推理・歴史的地層・二重語・民間語源の見破りに挑戦。すべての問題に詳しい語源解説が付きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-shell">
+          <div class="quiz-top">
+            <div class="filter-pills" id="quiz-cat-pills"></div>
+            <div class="quiz-stats">
+              <span>問題 <strong id="quiz-stat-num">1 / 20</strong></span>
+              <span>正解 <strong id="quiz-stat-score">0</strong></span>
+              <span>連続 <strong id="quiz-stat-streak">0</strong></span>
+            </div>
+          </div>
+
+          <div class="quiz-progress-track" aria-hidden="true">
+            <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+          </div>
+
+          <div id="quiz-body" aria-live="polite"></div>
+
+          <div class="quiz-footer">
+            <span style="font-size:0.8rem;color:var(--ink-muted);">※ 分野タブを切り替えるといつでもテーマ別演習ができます</span>
+            <div style="display:flex;gap:8px;">
+              <button type="button" class="btn btn-primary" id="quiz-next-btn" hidden>次の問題へ →</button>
+              <button type="button" class="btn btn-primary" id="quiz-restart-btn" hidden>もう一度挑戦する</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 2: Compact HisatorNotebook Footer Pre-Banner (PR · 広告)
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner sponsor-banner-compact">
+          <div class="sponsor-logo-wrap">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="52"
+              height="52"
+              alt="HisatorNotebook 公式アイコン"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">LEARNING WORKSPACE FOR ENGLISH &amp; EXAMS</p>
+            <h2 class="sponsor-title" style="font-size:1.05rem;">覚えた語根と英単語を、自分だけのマインドマップ辞典に育てよう。</h2>
+            <p class="sponsor-desc" style="margin-bottom:0;">
+              <strong>HisatorNotebook</strong>（Windows / Android）なら、階層マインドマップ・PDF書き込み・広告なし動画学習・3大AI連携＆317資格試験対策が1つのアプリで完結。
+            </p>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary btn-sm"
+              id="ad-bottom-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              hisator-notebook.com へ ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER & LIVE VISITOR COUNTER PANEL
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand-title">英語の語源アトラス（English Etymology Atlas）</h2>
+          <p class="footer-desc">
+            英単語を丸暗記の記号ではなく「歴史・文化・構造が宿る生きた地図」として読み解くためのオープン学習サイト。ビルド不要の純粋な HTML / CSS / JavaScript で構成され、GitHub Pages で公開しています。
+          </p>
+          <p class="footer-sources">
+            主な学術参考資料：Oxford English Dictionary (OED) / Online Etymology Dictionary (Douglas Harper) / Calvert Watkins <em>The American Heritage Dictionary of Indo-European Roots</em> / Thomas Finkenstaedt &amp; Dieter Wolff <em>Ordered Profusion</em> (1973)
+          </p>
+        </div>
+
+        <!-- Live Visitor Counter Panel -->
+        <section class="vc-panel" id="visitor-counter" aria-label="来客数カウンター">
+          <div class="vc-panel-head">
+            <h3 class="vc-panel-title">来客数カウンター</h3>
+            <span class="vc-status">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計データを読み込み中...</span>
+            </span>
+          </div>
+          <div class="vc-metrics">
+            <div class="vc-metric">
+              <span class="vc-metric-label">累計来客数</span>
+              <span class="vc-metric-val" id="footer-visitor-count">---</span>
+            </div>
+            <div class="vc-metric">
+              <span class="vc-metric-label">本日の来客数 (JST)</span>
+              <span class="vc-metric-val" id="today-visitor-count">---</span>
+            </div>
+            <div class="vc-metric">
+              <span class="vc-metric-label">あなたの訪問回数</span>
+              <span class="vc-metric-val" id="personal-visit-count">1</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 英語の語源アトラス（English Etymology Atlas）</span>
+        <span>
+          PR：<a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook（hisator-notebook.com）</a>
+          ・
+          <a href="https://github.com/PG-Darksan/english-etymology" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       ROOT DETAIL MODAL (RADIAL WORD FAMILY TREE)
+       ====================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="root-modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-label="語根ファミリー詳細"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="root-modal-close" aria-label="閉じる">×</button>
+      <div id="root-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Scripts (deferred in dependency order) -->
+  <script src="./data-core.js" defer></script>
+  <script src="./data-lexicon.js" defer></script>
+  <script src="./counter.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
