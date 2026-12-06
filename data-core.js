@@ -1194,7 +1194,7 @@ window.ETYM_CORE = (function () {
       code: "pos / pon",
       origin: "latin",
       originLabel: "ラテン語 ponere",
-      pie: "*apo- + *sinere (離して置く)",
+      pie: "*apo- + ラテン語 sinere (離して置く)",
       gloss: "置く",
       combos: {
         re: { word: "repose / repository", ipa: "/rɪˈpɑːzətɔːri/", meaning: "保管庫・リポジトリ", formula: "re（後ろへ大切に）+ pos（置く）+ itory", note: "コードや資料を安全にしまい置く場所 → GitHub の repository！", deriv: "repose（休息）" },
