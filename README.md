@@ -2,7 +2,7 @@
 
 英単語の成り立ちを **歴史的地層・語根と接辞の構造・三重語と二重語・物語・クイズ** から体系的に学べる、ビルド不要の静的 Web 学習サイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/english-etymology/
+- **公開URL（GitHub Pages）**: https://english-etymology.hisator-notebook.com/
 - **スポンサーリンク（PR）**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主な機能
