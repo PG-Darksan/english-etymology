@@ -21,7 +21,7 @@ window.ETYM_CORE = (function () {
       period: "1066年 ノルマン征服以降〜中英語期",
       role: "政治・法律・軍事・料理・芸術・社交の洗練された語彙",
       description:
-        "1066年のヘイスティングズの戦いでノルマンディー公ウィリアムがイングランドを征服したことで、王侯貴族・裁判所・宮廷の言語がフランス語（アングロ＝ノルマン語）になりました。以来、統治・裁判・ファッション・高級料理に関わる膨大な語彙が英語に流入しました。",
+        "1066年のヘイスティングズの戦いでノルマンディー公ウィリアムがイングランドを征服し、王侯貴族・裁判所・宮廷の言語がフランス語（アングロ＝ノルマン語）になった。以来、統治・裁判・ファッション・高級料理の語彙が大量に流入した",
       examples: [
         { word: "government", jp: "政府" },
         { word: "justice", jp: "正義・司法" },
@@ -41,7 +41,7 @@ window.ETYM_CORE = (function () {
       period: "キリスト教伝来（597年）＆ ルネサンス期（16–17世紀）",
       role: "学術・抽象概念・ビジネス・論理・医学・宗教の語彙",
       description:
-        "ローマ帝国の共通語であり、中世ヨーロッパの教会と大学の公用語だったラテン語。特にルネサンス以降、科学・法学・哲学の専門書を通じて数万語が直接輸入されました。接頭辞＋語根＋接尾辞の「組み立て式」で語彙が増えるため、語源学習で最もレバレッジが効く地層です。",
+        "ローマ帝国の共通語で、中世ヨーロッパの教会と大学の公用語だったラテン語。ルネサンス以降、科学・法学・哲学の専門書を通じて数万語が直接輸入された。接頭辞＋語根＋接尾辞の「組み立て式」で語彙が増えるため、語源学習で最も効果が大きい地層。",
       examples: [
         { word: "education", jp: "教育（引き出すこと）" },
         { word: "transport", jp: "輸送（越えて運ぶ）" },
@@ -61,7 +61,7 @@ window.ETYM_CORE = (function () {
       period: "5世紀アングロ＝サクソン定住 ＆ 9–11世紀ヴァイキング接触",
       role: "身体・家族・自然・基本動作・前置詞・代名詞など英語の骨格",
       description:
-        "英語の本来の幹にあたる地層です。辞書の見出し語数では26%ですが、日常会話・文章で最頻出する基本100語の実に9割以上を占めます。短く力強い1音節語が多く、心の琴線に触れる直接的な響きを持ちます。古ノルド語（ヴァイキング）からは sky, window, they/them が入りました。",
+        "英語本来の幹にあたる地層。辞書の見出し語数では26%だが、日常会話・文章で最頻出する基本100語の9割以上を占める。短く力強い1音節語が多い。古ノルド語（ヴァイキング）からは sky, window, they/them が入った。",
       examples: [
         { word: "water / fire", jp: "水・火" },
         { word: "mother / father", jp: "母・父" },
@@ -81,7 +81,7 @@ window.ETYM_CORE = (function () {
       period: "ルネサンス期〜現代の科学技術命名",
       role: "科学・医学・哲学・民主主義・演劇・テクノロジーの専門用語",
       description:
-        "比率は6%ながら、現代の科学・医療・学術・ITの世界では圧倒的な存在感を放ちます。photo-（光）、bio-（生命）、tele-（遠く）、chrono-（時間）、-logy（学問）のように2つの語根を連結して新語を造る力が極めて高く、telephone や photograph のように近代以降の発明品にもギリシャ語パーツが選ばれました。",
+        "比率は6%だが、現代の科学・医療・学術・ITでは存在感が大きい。photo-（光）、bio-（生命）、tele-（遠く）、chrono-（時間）、-logy（学問）のように2つの語根を連結して新語を造る力が高く、telephone や photograph など近代以降の発明品にもギリシャ語パーツが選ばれた。",
       examples: [
         { word: "democracy", jp: "民主主義（民衆の支配）" },
         { word: "philosophy", jp: "哲学（知への愛）" },
@@ -101,7 +101,7 @@ window.ETYM_CORE = (function () {
       period: "大航海時代〜現代グローバル社会",
       role: "世界各地の文化・食・科学・生活用品・固有名詞由来の語彙",
       description:
-        "英語は世界中の言語から語彙を貪欲に取り込んできた「開かれた言語」です。アラビア語の数学・天文学用語（algebra, zero, algorithm）、インドの生活語（shampoo, pajama）、オランダ語の航海語（yacht, cruise）、チェコ語の robot、そして日本語の tsunami, tycoon, emoji まで多彩な地層が広がります。",
+        "英語は世界中の言語から語彙を取り込んできた「開かれた言語」。アラビア語の数学・天文学用語（algebra, zero, algorithm）、インドの生活語（shampoo, pajama）、オランダ語の航海語（yacht, cruise）、チェコ語の robot、日本語の tsunami, tycoon, emoji まで多彩な層がある。",
       examples: [
         { word: "algorithm", jp: "アラビア語（数学者の名）" },
         { word: "shampoo", jp: "ヒンディー語（揉む）" },
@@ -120,11 +120,11 @@ window.ETYM_CORE = (function () {
       shortName: "印欧祖語（PIE）",
       title: "すべてのはじまり：インド・ヨーロッパ祖語（PIE）",
       summary:
-        "英語・ドイツ語・ラテン語・ギリシャ語・ロシア語・サンスクリット語まで、ユーラシア大陸の広大な言語群は、かつて黒海・カスピ海北岸の草原地帯で話されていたとされる単一の祖先言語「印欧祖語（Proto-Indo-European）」から枝分かれしました。",
+        "英語・ドイツ語・ラテン語・ギリシャ語・ロシア語・サンスクリット語など、ユーラシア大陸の広大な言語群は、黒海・カスピ海北岸の草原地帯で話されていたとされる単一の祖先言語「印欧祖語（Proto-Indo-European）」から分岐した",
       highlights: [
-        "文字記録は残っていないが、比較言語学によって *pəter-（父）や *ped-（足）などの語根が精密に再構されている。",
-        "ゲルマン語派で起きた規則的な子音変化「グリムの法則」により、同じ祖先から foot（英語）と pedal（ラテン系）のように異なる姿が生まれた。",
-        "数字（1〜10）、親族名（mother, brother）、身体部位（heart, knee）、天体（star, sun）に共通の痕跡が色濃く残る。"
+        "文字記録は残っていないが、比較言語学により *pəter-（父）や *ped-（足）などの語根が精密に再構されている",
+        "ゲルマン語派の規則的な子音変化「グリムの法則」により、同じ祖先から foot（英語）と pedal（ラテン系）のように異なる形が生まれた",
+        "数字（1〜10）、親族名（mother, brother）、身体部位（heart, knee）、天体（star, sun）に共通の痕跡が濃く残る"
       ],
       words: [
         { word: "*pəter-", desc: "英語 father / ラテン paternal / ギリシャ patriarch" },
@@ -140,11 +140,11 @@ window.ETYM_CORE = (function () {
       shortName: "古英語期",
       title: "アングロ＝サクソン定住とヴァイキングの衝撃（Old English）",
       summary:
-        "5世紀半ば、北ドイツ・デンマーク付近からアングル人・サクソン人・ジュート人がブリテン島へ渡来し、古英語（アングロ＝サクソン語）が誕生します。さらに9〜11世紀には北欧ヴァイキング（古ノルド語）がイングランド北東部を支配し、日常語と文法を劇的に簡素化させました。",
+        "5世紀半ば、北ドイツ・デンマーク付近からアングル人・サクソン人・ジュート人がブリテン島へ渡来し、古英語（アングロ＝サクソン語）が誕生した。9〜11世紀には北欧ヴァイキング（古ノルド語）がイングランド北東部を支配し、日常語と文法を大きく簡素化させた。",
       highlights: [
-        "597年のキリスト教伝来により、ラテン文字と教会関連の初期ラテン語（angel, candle, school, bishop）が導入された。",
-        "古ノルド語との密接な接触で、英語は三人称複数代名詞 they / them / their すら借用した（言語学的に極めて珍しい現象）。",
-        "同じゲルマン祖語から古英語 shirt と古ノルド語 skirt が並び立ち、意味を分化させた。"
+        "597年のキリスト教伝来で、ラテン文字と教会関連の初期ラテン語（angel, candle, school, bishop）が入った",
+        "古ノルド語との密接な接触で、三人称複数代名詞 they / them / their まで借用した（言語学的に極めて珍しい）",
+        "同じゲルマン祖語から古英語 shirt と古ノルド語 skirt が並び立ち、意味が分化した"
       ],
       words: [
         { word: "window", desc: "古ノルド語 vindauga（風の目）" },
@@ -160,10 +160,10 @@ window.ETYM_CORE = (function () {
       shortName: "中英語・ノルマン征服",
       title: "1066年ノルマン征服：英語が二重構造になった歴史的転換点",
       summary:
-        "1066年、フランス語を話すノルマンディー公ウィリアムがイングランド王に即位。以後約300年にわたり支配層はフランス語、庶民は英語を話す二言語社会が続き、英語の語彙体系に約1万語ものフランス語が雪崩れ込みました。",
+        "1066年、フランス語を話すノルマンディー公ウィリアムがイングランド王に即位。以後約300年、支配層はフランス語、庶民は英語を話す二言語社会が続き、約1万語ものフランス語が英語に流入した",
       highlights: [
         "家畜を育てる農民の古英語（cow, pig, sheep）と、食卓で味わう貴族のフランス語（beef, pork, mutton）が共存した。",
-        "古英語にあった複雑な名詞の性や格変化が大きく脱落し、語順（SVO）重視の近代的な文法へ移行した。",
+        "古英語の複雑な名詞の性・格変化が大きく脱落し、語順（SVO）重視の近代的な文法へ移行した",
         "14世紀末のチョーサー『カンタベリー物語』の頃には、フランス語と融合した中英語が文学語として復権した。"
       ],
       words: [
@@ -180,11 +180,11 @@ window.ETYM_CORE = (function () {
       shortName: "ルネサンス＆大母音推移",
       title: "ルネサンスの学術革命と「綴りと発音のズレ」の誕生",
       summary:
-        "活版印刷の普及（1476年キャクストン）、シェイクスピアの活躍、そして科学革命が重なった初期近代英語期。古典ラテン語・ギリシャ語から膨大な知の語彙が直接取り込まれる一方、発音側では「大母音推移（Great Vowel Shift）」が進行しました。",
+        "活版印刷の普及（1476年キャクストン）、シェイクスピアの活躍、科学革命が重なった初期近代英語期。古典ラテン語・ギリシャ語から知の語彙が大量に直接取り込まれる一方、発音では「大母音推移（Great Vowel Shift）」が進行した。",
       highlights: [
-        "長母音の発音が玉突き状に変化した（例：name が「ナーメ→ネイム」、bite が「ビーテ→バイト」）。印刷術が変化途中の綴りを固定したため、現代英語の「綴りと発音のズレ」が生じた。",
-        "シェイクスピアは eyeball, lonely, bedroom, generous など1,700語以上の初出・普及に関わったとされる。",
-        "ラテン語に似せようとした学者の誤解で debt（古仏語 dette にラテン語 debitum の b を挿入）や island（古英語 igland にラテン語 insula の s を誤挿入）の黙字が生まれた。"
+        "長母音の発音が玉突き状に変化した（例：name が「ナーメ→ネイム」、bite が「ビーテ→バイト」）。印刷術が変化途中の綴りを固定したため、現代英語の「綴りと発音のズレ」が生じた",
+        "シェイクスピアは eyeball, lonely, bedroom, generous など1,700語以上の初出・普及に関わったとされる",
+        "ラテン語に似せようとした学者の誤解で、debt（古仏語 dette にラテン語 debitum の b を挿入）や island（古英語 igland にラテン語 insula の s を誤挿入）の黙字が生まれた"
       ],
       words: [
         { word: "democracy", desc: "ギリシャ語 dēmokratia（16世紀英語に定着）" },
@@ -200,10 +200,10 @@ window.ETYM_CORE = (function () {
       shortName: "世界展開と借用語",
       title: "大英帝国・産業革命・世界中の言語との出会い",
       summary:
-        "産業革命で新しい技術・社会概念が次々と命名されると同時に、海洋交易と植民地ネットワークを通じて、アジア・中東・アメリカ大陸・オセアニアの言葉が英語の辞書に次々と登録されました。",
+        "産業革命で新技術・社会概念が次々と命名され、海洋交易と植民地ネットワークを通じてアジア・中東・アメリカ大陸・オセアニアの言葉が英語の辞書に加わった。",
       highlights: [
-        "1755年サミュエル・ジョンソンの『英語辞典』、1884年刊行開始の『オックスフォード英語辞典（OED）』が語源研究を科学へと押し上げた。",
-        "電信・鉄道・写真・生物学の誕生に合わせ、telegraph, photograph, dinosaur（恐ろしいトカゲ）などギリシャ語由来の新造語が爆発的に増えた。",
+        "1755年サミュエル・ジョンソンの『英語辞典』と、1884年刊行開始の『オックスフォード英語辞典（OED）』が語源研究を科学へ押し上げた",
+        "電信・鉄道・写真・生物学の誕生に合わせ、telegraph, photograph, dinosaur（恐ろしいトカゲ）などギリシャ語由来の新造語が急増した",
         "幕末・明治の日本からは tycoon（大君＝将軍）、rickshaw（人力車）、kimono、ju-jitsu などが英語圏へ広まった。"
       ],
       words: [
@@ -220,17 +220,17 @@ window.ETYM_CORE = (function () {
       shortName: "現代・デジタル時代",
       title: "グローバル英語とデジタル・ミームの語源",
       summary:
-        "20世紀以降の英語は国際共通語となり、かばん語（混成語）・頭字語・既存の日常語のメタファー転用によって、現在進行形で新しい語彙を生み出し続けています。",
+        "20世紀以降の英語は国際共通語となり、かばん語（混成語）・頭字語・日常語のメタファー転用によって新語を生み続けている。",
       highlights: [
         "かばん語（Portmanteau）：breakfast + lunch → brunch、smoke + fog → smog、iPod + broadcast → podcast。",
         "IT用語は身近な比喩と古典語が交差する：mouse（ネズミ）、cloud（雲図）、firewall（防火壁）、algorithm（9世紀ペルシアの数学者）。",
-        "日本のサブカルチャーと生活文化からは anime, manga, karaoke, emoji（絵文字）, umami（旨味）, bento が国際語として定着。"
+        "日本のサブカルチャーと生活文化から anime, manga, karaoke, emoji（絵文字）, umami（旨味）, bento が国際語として定着"
       ],
       words: [
         { word: "robot", desc: "1920年チェコの劇作家チャペック『R.U.R.』：robota（強制労働）" },
         { word: "podcast", desc: "2004年登場のかばん語：iPod + broadcast" },
         { word: "cybernetics", desc: "ギリシャ語 kybernētēs（舵取り・操縦士）→ cyber- へ" },
-        { word: "emoji", desc: "日本語「絵文字」。emotion と偶然似るが語源は完全に別！" },
+        { word: "emoji", desc: "日本語「絵文字」。emotion と偶然似るが語源は別" },
         { word: "laser", desc: "Light Amplification by Stimulated Emission of Radiation の頭字語" }
       ]
     }
@@ -315,7 +315,7 @@ window.ETYM_CORE = (function () {
         { text: "-ation", role: "suffix", gloss: "〜すること（名詞化）" }
       ],
       formula: "向こう側へ（trans）＋ 運ぶ（port）＋ こと（-ation）→ 荷や人を別の場所へ運ぶ「輸送」",
-      note: "語根 port（運ぶ）は空港 airport、輸出 export、輸入 import、携帯できる portable まで一挙に繋がります。",
+      note: "語根 port（運ぶ）は空港 airport、輸出 export、輸入 import、携帯できる portable に繋がる",
       exampleEn: "Public transportation connects every corner of the city.",
       exampleJp: "公共交通機関が街の隅々を結んでいる。",
       siblings: ["export", "import", "portable", "support", "report"]
@@ -333,7 +333,7 @@ window.ETYM_CORE = (function () {
         { text: "spect", role: "root", gloss: "見る（specere）" }
       ],
       formula: "振り返って（re）＋ もう一度見る（spect）→ 一目置く・わざわざ見直す対象＝「尊敬する」",
-      note: "「もう一度わざわざ見返したくなる人物」という身体感覚が「尊敬」の原義です。",
+      note: "「もう一度わざわざ見返したくなる人物」という感覚が「尊敬」の原義",
       exampleEn: "We deeply respect her lifelong dedication to linguistics.",
       exampleJp: "私たちは彼女の言語学への生涯の献身を深く尊敬している。",
       siblings: ["inspect", "expect", "prospect", "perspective", "spectator"]
@@ -352,7 +352,7 @@ window.ETYM_CORE = (function () {
         { text: "-ation", role: "suffix", gloss: "〜すること（名詞化）" }
       ],
       formula: "外へ（e）＋ 導き出す（duc）＋ こと（-ation）→ 知識を詰め込むのではなく「才能を引き出すこと」",
-      note: "子音 d の前で ex- が e- に簡略化。conduct（指揮する）、introduce（中へ導く＝紹介する）と同じ語根です。",
+      note: "子音 d の前で ex- が e- に簡略化。conduct（指揮する）、introduce（中へ導く＝紹介する）と同じ語根",
       exampleEn: "True education draws out the potential within each learner.",
       exampleJp: "真の教育は、それぞれの学習者の内にある可能性を引き出す。",
       siblings: ["introduce", "produce", "reduce", "conduct", "deduce"]
@@ -372,7 +372,7 @@ window.ETYM_CORE = (function () {
         { text: "-al", role: "suffix", gloss: "〜の（形容詞化）" }
       ],
       formula: "間（inter）＋ 生まれを同じくする集団（nation）＋ の（-al）→ 国と国との間の＝「国際的な」",
-      note: "1780年に哲学者ジェレミ・ベンサムが法律用語として造語した比較的新しいラテン系合成語です。",
+      note: "1780年に哲学者ジェレミ・ベンサムが法律用語として造語した、比較的新しいラテン系合成語",
       exampleEn: "International treaties require careful wording across languages.",
       exampleJp: "国際条約は複数の言語にまたがる慎重な表現を必要とする。",
       siblings: ["native", "nature", "renaissance", "innate", "prenatal"]
@@ -391,7 +391,7 @@ window.ETYM_CORE = (function () {
         { text: "-able", role: "suffix", gloss: "〜できる（形容詞化）" }
       ],
       formula: "前もって（pre）＋ 言う（dict）＋ できる（-able）→ 起こる前に言い当てられる＝「予測可能な」",
-      note: "dict（言う）は dictionary（辞書）、contradict（反対に言う＝矛盾する）、verdict（真実を言う＝評決）に広がります。",
+      note: "dict（言う）は dictionary（辞書）、contradict（反対に言う＝矛盾する）、verdict（真実を言う＝評決）に広がる",
       exampleEn: "Sound changes in language are often surprisingly predictable.",
       exampleJp: "言語の音韻変化はしばしば驚くほど予測可能である。",
       siblings: ["dictionary", "contradict", "verdict", "indict", "dictate"]
@@ -410,7 +410,7 @@ window.ETYM_CORE = (function () {
         { text: "-ible", role: "suffix", gloss: "〜できる（-able の異形）" }
       ],
       formula: "ない（in）＋ 見る（vis）＋ できる（-ible）→ 見ることができない＝「目に見えない」",
-      note: "語根 vid / vis は video（私は見る）、provide（前もって見る＝備える・供給する）、revise（見直す）と同源。",
+      note: "語根 vid / vis は video（私は見る）、provide（前もって見る＝備える・供給する）、revise（見直す）と同源",
       exampleEn: "Etymology reveals the invisible threads linking everyday words.",
       exampleJp: "語源学は日常語どうしを結ぶ目に見えない糸を明らかにする。",
       siblings: ["vision", "video", "provide", "revise", "supervise"]
@@ -428,7 +428,7 @@ window.ETYM_CORE = (function () {
         { text: "struct", role: "root", gloss: "積み上げる・築く（struere）" }
       ],
       formula: "一緒に（con）＋ 積み上げる（struct）→ 部品を集めて組み上げる＝「建設する」",
-      note: "接頭辞を替えるだけで destroy/destruct（下へ崩す＝破壊）、instruct（中に築く＝指導）、obstruct（前に塞ぐ＝妨害）へ変化します。",
+      note: "接頭辞を替えるだけで destroy/destruct（下へ崩す＝破壊）、instruct（中に築く＝指導）、obstruct（前に塞ぐ＝妨害）に変化する",
       exampleEn: "Scholars construct Proto-Indo-European roots by comparing cognates.",
       exampleJp: "学者たちは同源語を比較して印欧祖語の語根を再構する。",
       siblings: ["structure", "instruct", "destroy", "obstruct", "instrument"]
@@ -446,7 +446,7 @@ window.ETYM_CORE = (function () {
         { text: "gress", role: "root", gloss: "歩む（gradi）" }
       ],
       formula: "前へ（pro）＋ 歩む（gress）→ 一歩ずつ前方へ進むこと＝「進歩・進行」",
-      note: "grad / gress は grade（段階）、graduate（段階を終える＝卒業する）、aggressive（相手へ踏み込む＝攻撃的な）と同源。",
+      note: "grad / gress は grade（段階）、graduate（段階を終える＝卒業する）、aggressive（相手へ踏み込む＝攻撃的な）と同源",
       exampleEn: "Steady daily reading yields visible progress in vocabulary.",
       exampleJp: "毎日の着実な読書は語彙力に目に見える進歩をもたらす。",
       siblings: ["grade", "graduate", "congress", "aggressive", "regress"]
@@ -465,7 +465,7 @@ window.ETYM_CORE = (function () {
         { text: "-ive", role: "suffix", gloss: "〜の性質を持つ（形容詞化）" }
       ],
       formula: "こちらへ（ad→at）＋ 引き寄せる（tract）＋ 性質（-ive）→ 人の心を惹きつける＝「魅力的な」",
-      note: "【子音同化の典型】ad- + tract が発音しやすいように d が t に同化し attract になります。",
+      note: "【子音同化の典型】ad- + tract が発音しやすいよう d が t に同化して attract になる",
       exampleEn: "An attractive design makes complex reference material inviting.",
       exampleJp: "魅力的なデザインは複雑な資料も親しみやすいものにする。",
       siblings: ["contract", "extract", "distract", "abstract", "tractor"]
@@ -484,7 +484,7 @@ window.ETYM_CORE = (function () {
         { text: "-ible", role: "suffix", gloss: "〜できる（形容詞化）" }
       ],
       formula: "ない（in→im）＋ 能力がある（poss）＋ できる（-ible）→ 成し得ない＝「不可能な」",
-      note: "【子音同化】両唇音 p / b / m の前では n を発音しにくいため、唇を閉じる m に変化（in- → im-）します。",
+      note: "【子音同化】両唇音 p / b / m の前では n が発音しにくいため、唇を閉じる m に変化（in- → im-）する",
       exampleEn: "Without etymology, memorizing ten thousand words feels impossible.",
       exampleJp: "語源なしでは、1万語を丸暗記するのは不可能に思える。",
       siblings: ["possible", "power", "potent", "possess", "potential"]
@@ -503,7 +503,7 @@ window.ETYM_CORE = (function () {
         { text: "-ence", role: "suffix", gloss: "こと・場（名詞化）" }
       ],
       formula: "一箇所へ（con）＋ 意見を持ち寄る（fer）＋ こと（-ence）→ 皆が考えを持ち寄る「会議」",
-      note: "fer（運ぶ）は英語最重要語根の1つ。differ（離れて運ぶ＝異なる）、prefer（前に運ぶ＝好む）、offer（向かって運ぶ＝提供する）。",
+      note: "fer（運ぶ）は英語最重要語根の1つ。differ（離れて運ぶ＝異なる）、prefer（前に運ぶ＝好む）、offer（向かって運ぶ＝提供する）",
       exampleEn: "Linguists gathered at the annual conference in Oxford.",
       exampleJp: "言語学者たちはオックスフォードの年次会議に集まった。",
       siblings: ["transfer", "differ", "prefer", "refer", "offer"]
@@ -522,7 +522,7 @@ window.ETYM_CORE = (function () {
         { text: "-ion", role: "suffix", gloss: "こと（名詞化）" }
       ],
       formula: "契約書の末尾（下＝sub）に ＋ 名前を書く（script）＋ こと（-ion）→ 同意の署名 → 「定期購読・継続契約」",
-      note: "describe（書き下す＝描写する）、prescribe（あらかじめ書く＝処方する）、manuscript（手で書いたもの＝原稿）も同源。",
+      note: "describe（書き下す＝描写する）、prescribe（あらかじめ書く＝処方する）、manuscript（手で書いたもの＝原稿）も同源",
       exampleEn: "Our monthly journal offers both print and digital subscriptions.",
       exampleJp: "私たちの月刊誌は紙版とデジタル版の定期購読を提供している。",
       siblings: ["describe", "prescribe", "manuscript", "postscript", "inscribe"]
@@ -541,7 +541,7 @@ window.ETYM_CORE = (function () {
         { text: "spond", role: "root", gloss: "約束する・誓う（spondere）" }
       ],
       formula: "互いに（con→cor）＋ 返答し（re）＋ 約束し合う（spond）→ ぴたりと響き合う＝「一致する・文通する」",
-      note: "spond（誓う）は sponsor（保証人・スポンサー）、spouse（結婚を誓った配偶者）、responsible（応答できる＝責任ある）の語源です。",
+      note: "spond（誓う）は sponsor（保証人・スポンサー）、spouse（結婚を誓った配偶者）、responsible（応答できる＝責任ある）の語源",
       exampleEn: "English 'f' systematically corresponds to Latin 'p' under Grimm's Law.",
       exampleJp: "グリムの法則のもとで、英語の f はラテン語の p に体系的に対応する。",
       siblings: ["respond", "responsible", "sponsor", "spouse", "despondent"]
@@ -560,7 +560,7 @@ window.ETYM_CORE = (function () {
         { text: "-ate", role: "suffix", gloss: "〜する（動詞化）" }
       ],
       formula: "余暇（otium）が ＋ ない（neg）＋ 状態にする（-ate）→ 休まず商売に励む → 「取引・交渉する」",
-      note: "英語の business（busy + -ness＝忙しいこと）とまったく同じ発想！ラテン語でも「仕事（negotium）」は「余暇の否定」でした。",
+      note: "英語の business（busy + -ness＝忙しいこと）と同じ発想。ラテン語でも「仕事（negotium）」は「余暇の否定」だった",
       exampleEn: "Both parties met to negotiate the licensing terms.",
       exampleJp: "双方はライセンス条件を交渉するために会談した。",
       siblings: ["negative", "neglect", "deny", "renegade"]
@@ -579,7 +579,7 @@ window.ETYM_CORE = (function () {
         { text: "-ate", role: "suffix", gloss: "〜する（動詞化）" }
       ],
       formula: "共に（con→col）＋ 働く（labor）＋ する（-ate）→ 力を合わせて作業する「協働する」",
-      note: "elaborate（外へ労力を注ぎ出す＝精巧な）、laboratory（働く場所＝研究室）も同じ語根 labor です。",
+      note: "elaborate（外へ労力を注ぎ出す＝精巧な）、laboratory（働く場所＝研究室）も同じ語根 labor",
       exampleEn: "Designers and historians collaborated to build this atlas.",
       exampleJp: "デザイナーと歴史家が協力してこのアトラスを作り上げた。",
       siblings: ["labor", "laboratory", "elaborate", "laborious"]
@@ -598,7 +598,7 @@ window.ETYM_CORE = (function () {
         { text: "-ment", role: "suffix", gloss: "こと・手段（名詞・転じて動詞）" }
       ],
       formula: "中を（im）＋ 満たす（ple）＋ 手段（-ment）→ 計画や枠組みに中身を満たす＝「実行・実装する」",
-      note: "ple（満たす）は complete（完全に満たす）、supply（下から補い満たす）、plenty（満ち足りた量）と繋がります。",
+      note: "ple（満たす）は complete（完全に満たす）、supply（下から補い満たす）、plenty（満ち足りた量）と繋がる",
       exampleEn: "The engineering team will implement the search index this week.",
       exampleJp: "開発チームは今週中に検索インデックスを実装する予定だ。",
       siblings: ["complete", "complement", "supply", "plenty", "deplete"]
@@ -617,7 +617,7 @@ window.ETYM_CORE = (function () {
         { text: "-eur", role: "suffix", gloss: "〜する人（仏語の名詞接尾辞）" }
       ],
       formula: "リスクの間に（entre）＋ 自ら掴み取る（pren）＋ 人（-eur）→ 新事業を請け負う「起業家」",
-      note: "同じフランス語根から enterprise（企て・企業）、comprehend（心で掴む＝理解する）、surprise（上から不意に掴む＝驚かせる）が生まれました。",
+      note: "同じフランス語根から enterprise（企て・企業）、comprehend（心で掴む＝理解する）、surprise（上から不意に掴む＝驚かせる）が生まれた",
       exampleEn: "An entrepreneur spots unmet needs and takes calculated risks.",
       exampleJp: "起業家は満たされていない需要を見抜き、計算されたリスクを取る。",
       siblings: ["enterprise", "comprehend", "apprehend", "surprise", "prison"]
@@ -636,7 +636,7 @@ window.ETYM_CORE = (function () {
         { text: "-ive", role: "suffix", gloss: "〜する性質・人（形容詞・名詞化）" }
       ],
       formula: "最後まで（ex）＋ 追い遂げる（secut）＋ 人（-ive）→ 決定を最後までやり遂げる「実行者・重役」",
-      note: "ex- の [ks] 音と secut の s が融合して execute の綴りになりました。sequence（順序）、consequence（結果）、second（次に続く＝2番目）と同源。",
+      note: "ex- の [ks] 音と secut の s が融合して execute の綴りになった。sequence（順序）、consequence（結果）、second（次に続く＝2番目）と同源",
       exampleEn: "Executive leadership turns strategy into measurable action.",
       exampleJp: "経営幹部のリーダーシップは戦略を測定可能な行動へ変える。",
       siblings: ["sequence", "consequence", "subsequent", "pursue", "second"]
@@ -655,7 +655,7 @@ window.ETYM_CORE = (function () {
         { text: "-ation", role: "suffix", gloss: "こと（名詞化）" }
       ],
       formula: "天秤の両側を一緒に（com）＋ 量って釣り合わせる（pens）＋ こと（-ation）→ 損失や労力に見合う「補償・報酬」",
-      note: "昔は貴金属を天秤に吊るして（pend）重さを量って支払ったため、expense（出費）、pension（年金）、depend（ぶら下がる＝依存する）がすべて繋がります。",
+      note: "昔は貴金属を天秤に吊るして（pend）重さを量って支払ったため、expense（出費）、pension（年金）、depend（ぶら下がる＝依存する）が繋がる",
       exampleEn: "Fair compensation reflects both skill and responsibility.",
       exampleJp: "公正な報酬はスキルと責任の両方を反映する。",
       siblings: ["depend", "expense", "pension", "suspend", "appendix"]
@@ -693,7 +693,7 @@ window.ETYM_CORE = (function () {
         { text: "-ive", role: "suffix", gloss: "〜の性質・もの" }
       ],
       formula: "奥まで突き抜けて（per）＋ 見通す（spect）＋ こと（-ive）→ 空間を見通す「遠近法」→ 転じて「ものの見方・視点」",
-      note: "ルネサンス絵画の線遠近法（perspectiva）から生まれ、現代では思考の「視点・大局観」を意味する重要語になりました。",
+      note: "ルネサンス絵画の線遠近法（perspectiva）から生まれ、現代では思考の「視点・大局観」を意味する重要語になった",
       exampleEn: "Historical linguistics offers a fresh perspective on modern spelling.",
       exampleJp: "歴史言語学は現代の綴りに対して新鮮な視点を与えてくれる。",
       siblings: ["respect", "inspect", "prospect", "retrospect", "spectrum"]
@@ -712,7 +712,7 @@ window.ETYM_CORE = (function () {
         { text: "-y", role: "suffix", gloss: "状態・学問（名詞化）" }
       ],
       formula: "知恵（sophia）を ＋ 愛すること（philo）→ ピタゴラスが「賢者ではなく知を愛する者」と名乗ったのが由来とされる「哲学」",
-      note: "soph（知恵）は sophisticated（洗練された）、sophomore（大学2年生＝知恵＋愚か moros に由来するユーモラスな語）にも顔を出します。",
+      note: "soph（知恵）は sophisticated（洗練された）、sophomore（大学2年生＝知恵＋愚か moros に由来するユーモラスな語）にも現れる",
       exampleEn: "Ancient Greek philosophy shaped Western logic and science.",
       exampleJp: "古代ギリシャ哲学は西洋の論理学と科学を形づくった。",
       siblings: ["philanthropy", "bibliophile", "sophisticated", "symphony"]
@@ -731,7 +731,7 @@ window.ETYM_CORE = (function () {
         { text: "-ion", role: "suffix", gloss: "こと（名詞化）" }
       ],
       formula: "反対のことを（contra）＋ 言う（dict）＋ こと（-ion）→ 自分の言葉と逆を言う＝「矛盾」",
-      note: "日本語の「矛盾」は韓非子の「どんな盾も貫く矛と、どんな矛も防ぐ盾」の故事、英語は「逆を言うこと」と発想の違いも面白い対比です。",
+      note: "日本語の「矛盾」は韓非子の「どんな盾も貫く矛と、どんな矛も防ぐ盾」の故事、英語は「逆を言うこと」という発想の違いが対照的",
       exampleEn: "The witness's second statement stood in direct contradiction to the first.",
       exampleJp: "証人の2度目の供述は最初の供述と真っ向から矛盾していた。",
       siblings: ["predict", "dictionary", "verdict", "contrast", "contrary"]
@@ -750,7 +750,7 @@ window.ETYM_CORE = (function () {
         { text: "-nce", role: "suffix", gloss: "状態・こと（名詞化）" }
       ],
       formula: "自分の周りに（circum）＋ 立っている（sta）＋ ものごと（-nce）→ 取り囲む「状況・環境」",
-      note: "sta（立つ）は英語屈指の巨大語根：stand, state, station, constant, distant, obstacle, understand すべて同じ印欧祖語 *stā- です。",
+      note: "sta（立つ）は英語屈指の巨大語根：stand, state, station, constant, distant, obstacle, understand はすべて同じ印欧祖語 *stā-",
       exampleEn: "Under normal circumstances, the archive opens at nine.",
       exampleJp: "通常の状況であれば、その資料館は9時に開館する。",
       siblings: ["constant", "distant", "instance", "substance", "station"]
@@ -769,7 +769,7 @@ window.ETYM_CORE = (function () {
         { text: "-ance", role: "suffix", gloss: "こと・状態（名詞化）" }
       ],
       formula: "再び（re）＋ 生まれる（naiss）＋ こと（-ance）→ 古典ギリシャ・ローマ文化の「再生・復興」",
-      note: "ラテン語の nasci（生まれる）は英語の native, nation, nature, naive のすべてを生みました。",
+      note: "ラテン語の nasci（生まれる）から英語の native, nation, nature, naive が生まれた",
       exampleEn: "The Renaissance poured thousands of Latin and Greek words into English.",
       exampleJp: "ルネサンス期には数千ものラテン語・ギリシャ語が英語へ流れ込んだ。",
       siblings: ["native", "nation", "nature", "naive", "innate"]
@@ -787,7 +787,7 @@ window.ETYM_CORE = (function () {
         { text: "-cracy", role: "root", gloss: "支配・権力（kratos）" }
       ],
       formula: "民衆（dēmos）による ＋ 支配・統治（kratos）→ 「民主主義」",
-      note: "demo- は pandemic（すべての民衆の＝世界的大流行）、demographics（人口統計）にも登場。-cracy は bureaucracy（官僚制）、aristocracy（貴族制）に共通します。",
+      note: "demo- は pandemic（すべての民衆の＝世界的大流行）、demographics（人口統計）にも登場。-cracy は bureaucracy（官僚制）、aristocracy（貴族制）に共通",
       exampleEn: "Classical Athens pioneered direct democracy in the fifth century BCE.",
       exampleJp: "古典期のアテネは紀元前5世紀に直接民主制を切り開いた。",
       siblings: ["pandemic", "epidemic", "bureaucracy", "aristocracy", "autocracy"]
@@ -806,7 +806,7 @@ window.ETYM_CORE = (function () {
         { text: "-uous", role: "suffix", gloss: "〜の傾向がある（形容詞化）" }
       ],
       formula: "どちらの方向へも（ambi）＋ 動く（ig）＋ 性質（-uous）→ 2通り以上に解釈が揺れる＝「曖昧な」",
-      note: "ambi-（両方）は ambidextrous（両利きの）、ambivalent（相反する感情を抱く）にも使われます。",
+      note: "ambi-（両方）は ambidextrous（両利きの）、ambivalent（相反する感情を抱く）にも使われる",
       exampleEn: "Legal contracts avoid ambiguous phrasing whenever possible.",
       exampleJp: "法的な契約書は可能な限り曖昧な表現を避ける。",
       siblings: ["agent", "agenda", "active", "ambivalent", "navigate"]
@@ -825,7 +825,7 @@ window.ETYM_CORE = (function () {
         { text: "-ence", role: "suffix", gloss: "こと（名詞化）" }
       ],
       formula: "密接に（con）＋ あとに続いてくる（sequ）＋ もの（-ence）→ ある行動の必然的な「結果」",
-      note: "sequ（続く）は英語の sequel（続編）、subsequent（その後の）、pursue（追い求める）と同源です。",
+      note: "sequ（続く）は英語の sequel（続編）、subsequent（その後の）、pursue（追い求める）と同源",
       exampleEn: "The Norman Conquest had profound consequences for English vocabulary.",
       exampleJp: "ノルマン征服は英語の語彙に深遠な結果をもたらした。",
       siblings: ["sequence", "sequel", "subsequent", "executive", "pursue"]
@@ -844,7 +844,7 @@ window.ETYM_CORE = (function () {
         { text: "-y", role: "suffix", gloss: "状態（名詞化）" }
       ],
       formula: "相手と共に（syn→sym）＋ 感じる・痛みを分かち合う（path）→ 「同情・共感」",
-      note: "接頭辞を変えると empathy（中に入って感じる＝感情移入）、apathy（感じない＝無関心）、antipathy（反感）と4兄弟になります！",
+      note: "接頭辞を変えると empathy（中に入って感じる＝感情移入）、apathy（感じない＝無関心）、antipathy（反感）の4兄弟になる",
       exampleEn: "Sympathy feels with another person; empathy steps inside their perspective.",
       exampleJp: "sympathy は相手に寄り添って感じ、empathy は相手の内面に入り込んで感じる。",
       siblings: ["empathy", "apathy", "antipathy", "pathology", "telepathy"]
@@ -881,7 +881,7 @@ window.ETYM_CORE = (function () {
         { text: "thesis", role: "root", gloss: "置くこと・組み立て（tithenai）" }
       ],
       formula: "光（photo）の力で ＋ 一緒に（syn）＋ 組み立てる（thesis）→ 「光合成」",
-      note: "日本語の「光合成」はまさにギリシャ語パーツの直訳！hypothesis（下に置く＝仮説）、antithesis（反対命題）も同じ thesis です。",
+      note: "日本語の「光合成」はギリシャ語パーツの直訳。hypothesis（下に置く＝仮説）、antithesis（反対命題）も同じ thesis",
       exampleEn: "Plants convert sunlight into chemical energy through photosynthesis.",
       exampleJp: "植物は光合成によって太陽光を化学エネルギーへ変換する。",
       siblings: ["photograph", "photon", "synthesis", "hypothesis", "thesis"]
@@ -900,7 +900,7 @@ window.ETYM_CORE = (function () {
         { text: "-tic", role: "suffix", gloss: "〜に関する（形容詞・名詞化）" }
       ],
       formula: "（病原菌の）生命（bio）に ＋ 対抗する（anti）＋ 物質（-tic）→ 「抗生物質」",
-      note: "対義の発想が probiotic（生命を助ける＝善玉菌）や symbiosis（共に生きる＝共生）です。",
+      note: "対義の発想が probiotic（生命を助ける＝善玉菌）や symbiosis（共に生きる＝共生）",
       exampleEn: "Penicillin became the world's first widely used antibiotic.",
       exampleJp: "ペニシリンは世界で初めて広く使われた抗生物質となった。",
       siblings: ["biology", "biography", "symbiosis", "biodegradable", "probiotic"]
@@ -918,7 +918,7 @@ window.ETYM_CORE = (function () {
         { text: "-scope", role: "root", gloss: "見る器具・観察する（skopein）" }
       ],
       formula: "極小のもの（micro）を ＋ 観察する器具（scope）→ 「顕微鏡」",
-      note: "ギリシャ語 skopein は実はラテン語 specere（spect）と印欧祖語 *spek- で繋がる遠い親戚です！",
+      note: "ギリシャ語 skopein は、ラテン語 specere（spect）と印欧祖語 *spek- で繋がる遠い親戚",
       exampleEn: "Under the microscope, a drop of pond water teems with life.",
       exampleJp: "顕微鏡の下では、一滴の池の水に生命が満ちあふれている。",
       siblings: ["telescope", "stethoscope", "horoscope", "kaleidoscope", "periscope"]
@@ -937,7 +937,7 @@ window.ETYM_CORE = (function () {
         { text: "-osis", role: "suffix", gloss: "過程・状態（ギリシャ語名詞化）" }
       ],
       formula: "別の状態へ移り変わって（meta）＋ 形を変える（morph）＋ 過程（-osis）→ 蝶の「変態」やカフカの『変身』",
-      note: "言語学の morpheme（形態素＝意味を持つ最小単位）や、眠りの神モルペウス由来の morphine（モルヒネ）も同じ語根です。",
+      note: "言語学の morpheme（形態素＝意味を持つ最小単位）や、眠りの神モルペウス由来の morphine（モルヒネ）も同じ語根",
       exampleEn: "A caterpillar undergoes complete metamorphosis to become a butterfly.",
       exampleJp: "青虫は完全変態を経て蝶になる。",
       siblings: ["morpheme", "morphology", "amorphous", "polymorphism"]
@@ -955,7 +955,7 @@ window.ETYM_CORE = (function () {
         { text: "sphere", role: "root", gloss: "球体（sphaira）" }
       ],
       formula: "半分（hemi）の ＋ 球体（sphere）→ 「半球」",
-      note: "「半分」を意味する接頭辞は、ギリシャ語系 hemi-（hemisphere）、ラテン語系 semi-（semicircle）、フランス語系 demi-（demigod）の3系統があります！",
+      note: "「半分」を意味する接頭辞は、ギリシャ語系 hemi-（hemisphere）、ラテン語系 semi-（semicircle）、フランス語系 demi-（demigod）の3系統",
       exampleEn: "Seasons in the Southern Hemisphere are opposite to those in the North.",
       exampleJp: "南半球の季節は北半球とは逆になる。",
       siblings: ["atmosphere", "biosphere", "stratosphere", "semicircle"]
@@ -974,7 +974,7 @@ window.ETYM_CORE = (function () {
         { text: "-y", role: "suffix", gloss: "現象・状態（名詞化）" }
       ],
       formula: "遠く離れて（tele）＋ 感じ取る（path）＋ 現象（-y）→ 1882年に心理学研究者F・マイヤーズがギリシャ語から造語",
-      note: "tele-（遠く）は telephone（遠い声）、television（遠くを見る）、telegram（遠くへ書く）と19–20世紀の通信革命を象徴します。",
+      note: "tele-（遠く）は telephone（遠い声）、television（遠くを見る）、telegram（遠くへ書く）と、19–20世紀の通信革命を象徴する",
       exampleEn: "Telephone, telescope, and telepathy all begin with Greek 'tele-' (far).",
       exampleJp: "telephone、telescope、telepathy はすべてギリシャ語の tele-（遠く）で始まる。",
       siblings: ["telephone", "telescope", "sympathy", "empathy", "television"]

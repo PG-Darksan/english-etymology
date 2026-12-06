@@ -195,7 +195,7 @@
       if (hits.length === 0) {
         resultsBox.innerHTML = `<div style="padding:12px 14px;font-size:0.86rem;color:var(--ink-muted);">「${esc(
           input.value.trim()
-        )}」に一致する項目が見つかりませんでした。例：spect, port, education, salary, panic</div>`;
+        )}」に一致する項目はない。例：spect, port, education, salary, panic</div>`;
         resultsBox.hidden = false;
         return;
       }
@@ -464,7 +464,7 @@
               </button>`
             )
             .join("")
-        : `<span style="font-size:0.86rem;color:var(--ink-muted);">該当する単語がありません。別のキーワードをお試しください。</span>`;
+        : `<span style="font-size:0.86rem;color:var(--ink-muted);">該当する単語がない。別のキーワードで検索</span>`;
 
     chipsWrap.querySelectorAll(".dissect-chip").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -787,7 +787,7 @@
         return okFilter && okQ;
       });
 
-      if (countEl) countEl.textContent = `${items.length} / ${LEX.CORE_ROOTS.length} 語根を表示中（カードをクリックすると放射状ツリーが開きます）`;
+      if (countEl) countEl.textContent = `${items.length} / ${LEX.CORE_ROOTS.length} 語根を表示中（カードをクリックで放射状ツリーを表示）`;
 
       gridWrap.className = "roots-grid";
       gridWrap.innerHTML =
@@ -812,7 +812,7 @@
                 </button>`
               )
               .join("")
-          : `<p style="grid-column:1/-1;color:var(--ink-muted);">一致する語根が見つかりませんでした。</p>`;
+          : `<p style="grid-column:1/-1;color:var(--ink-muted);">一致する語根がない</p>`;
 
       gridWrap.querySelectorAll(".root-card").forEach((card) => {
         card.addEventListener("click", () => {
@@ -1301,16 +1301,16 @@
       if (state.idx >= state.pool.length) {
         const ratio = state.pool.length ? state.score / state.pool.length : 0;
         let rank = "語源見習い（Apprentice）";
-        let comment = "接頭辞と語根の基本パターンをもう一度「分解ラボ」で試すと一気に視界が開けます！";
+        let comment = "接頭辞と語根の基本パターンを「分解ラボ」で再確認";
         if (ratio >= 0.9) {
           rank = "オックスフォード語源博士（Lexicographer）";
-          comment = "見事な語源リテラシー！初見の難単語でも構造から意味を鮮やかに見抜ける実力です。";
+          comment = "高得点。初見の難単語でも構造から意味を見抜ける";
         } else if (ratio >= 0.7) {
           rank = "印欧語研究員（Philologist）";
-          comment = "素晴らしい成績です！語根のネットワークと歴史的地層のつながりをしっかり掴んでいます。";
+          comment = "好成績。語根のネットワークと歴史的地層のつながりを把握している";
         } else if (ratio >= 0.5) {
           rank = "語根ハンター（Root Hunter）";
-          comment = "良い調子です！二重語や子音同化の法則を押さえるとさらに語彙力が加速します。";
+          comment = "まずまず。二重語や子音同化の法則を押さえるとさらに伸びる";
         }
 
         bodyEl.innerHTML = `
