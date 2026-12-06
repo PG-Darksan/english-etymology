@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://english-etymology.hisator-notebook.com/sitemap.xml
