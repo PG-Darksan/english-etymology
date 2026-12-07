@@ -1150,7 +1150,7 @@ window.ETYM_CORE = (function () {
         ex: { word: "evident", ipa: "/ˈevɪdənt/", meaning: "明らかな・明白な", formula: "ex→e（外から丸見えに）+ vid（見る）+ ent", note: "隠れようがなく外から誰の目にも見える → 明白な。", deriv: "evidence（証拠）" },
         pro: { word: "provide", ipa: "/prəˈvaɪd/", meaning: "供給する・備える", formula: "pro（前もって）+ vid（見る）", note: "先を見通して必要なものを準備しておく → 供給する。", deriv: "provision / provider" },
         ad: { word: "advise", ipa: "/ədˈvaɪz/", meaning: "助言する・忠告する", formula: "ad（〜の方へ）+ vis（見方を示す）", note: "古仏語 aviser 経由。どう見るべきか見解を示す → 助言する。", deriv: "advice / advisor" },
-        pre: { word: "previse / preview", ipa: "/ˈpriːvjuː/", meaning: "下見する・試写・プレビュー", formula: "pre（前もって）+ view（見る ← videre）", note: "view もフランス語経由で videre から生まれた同源語です。", deriv: "review / interview" },
+        pre: { word: "previse / preview", ipa: "/ˈpriːvjuː/", meaning: "下見する・試写・プレビュー", formula: "pre（前もって）+ view（見る ← videre）", note: "view もフランス語経由で videre から生まれた同源語", deriv: "review / interview" },
         inter: { word: "interview", ipa: "/ˈɪntərvjuː/", meaning: "面接・インタビュー", formula: "inter（互いに）+ view（見合う ← videre）", note: "フランス語 entrevue（互いに顔を合わせること）が原義。", deriv: "interviewer / interviewee" }
       }
     },
